@@ -1,5 +1,6 @@
 # TDBRAIN
 Code used in the paper The Two Decades Brainclinics Research Archive for Insights in Neurophysiology (TDBRAIN) database
+Versions up to 8 May 2024 were released under GPL-3.0; from this version the code is released under MIT.
 
 # TD-BRAIN-processing-code
 This python API can be used for automatic* EEG artifact removal (eye-blink) and detection. as well as processing and producing the figures in the TD-BRAIN manuscript. It loads the .csv files that are saved in the format described in the manuscript. If necessary it also repairs channels when there are too many artifacts within one channel. It wil mark the artifacts that it found in an artifact channel. This also prints out a .pdf report with the detected artifacts depicted in the ‘artifacts’ channel. 
